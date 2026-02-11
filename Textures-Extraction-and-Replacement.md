@@ -39,7 +39,7 @@ Don't forget the controls, especially F11, F12, [, ].
 <img width="240" height="157" alt="3" src="https://github.com/user-attachments/assets/477f933d-4eb7-45b4-89e9-b19664a54dc6" />
 </p>
 
-# Extraction
+# 2. Extraction
 From now on I'll keep it short. The rest of the steps are simple.
 We'll focus on the wall pointed by the arrow.
 
@@ -68,7 +68,7 @@ Now you should be able to find the texture file in your Dumps folder.
 <img width="458" height="165" alt="7" src="https://github.com/user-attachments/assets/2aa77fb4-0eb4-4fc8-b7e2-cd47d12b1ae6" />
 </p>
 
-# Compilation
+# 3. Compilation
 
 In order to modify the textures, we need to let peixoto know which texture we want to replace by compiling them.
 In peixoto, press "Compile Dumps" button and proceed. The more textures you have, the longer this process will take.
@@ -85,7 +85,7 @@ Next, copy all the textures from the Dumps folder and paste them into the Replac
 </p>
 
 
-# Textures Scaler
+# 4. Textures Scaler
 
 You can also use peixoto’s built-in upscaler. Once you've completed the previous steps, just press the "Texture scalers" button and adjust the settings to your needs.
 
@@ -93,7 +93,7 @@ You can also use peixoto’s built-in upscaler. Once you've completed the previo
 <img width="901" height="380" alt="10" src="https://github.com/user-attachments/assets/1f849471-ad5b-4746-b5f0-573db0bc3845" />
 </p>
 
-# Modification
+# 5. Modification
 
 Now, let's modify our texture from Replacements folder. Use GIMP or any other program that supports the `.dds` format.
 
@@ -103,7 +103,7 @@ Now, let's modify our texture from Replacements folder. Use GIMP or any other pr
 
 Once you finish, save the file.
 
-# Final Result
+# 6. Final Result
 
 Here's the result of our modification.
 
@@ -117,7 +117,7 @@ To make sure everything is correct, you can navigate through the texture thumbna
 <img width="784" height="610" alt="13" src="https://github.com/user-attachments/assets/4389ada3-49b0-4dea-b44f-d73bd352b301" />
 </p>
 
-# Tips
+# 7. Tips
 * Peixoto's built-in upscaler sucks. Textures upscaled with it are not much better than the originals. It increases the resolution (and file size), but the visual effect is almost the same. Use external upscalers to improve your textures in the Replacements folder, such as [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN).
 * Keep in mind that when you open a texture in a graphic editing app, it may appear upside down (at least in GIMP).
 * You can always repeat the extraction and compilation process. The `dump._dds` file will be overwritten every time you run the compilation. However, to do this, keep the previously extracted textures in the Dumps folder - they are required for compilation. If you don't plan to extract or use any new textures, you can delete the other textures in the Dumps folder. They are only needed in the Replacements folder. Just don't delete `dump._dds` - this file must remain in the Dumps folder.
