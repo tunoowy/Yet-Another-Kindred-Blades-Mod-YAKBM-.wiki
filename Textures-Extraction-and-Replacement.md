@@ -55,7 +55,7 @@ Once you start the game, press F11 (in my case) to see the texture thumbnails. S
 </p>
 
 As you can see, the injector found 440 textures in this area. Now let's find the texture of the wall we want to modify. Use [ and ] to navigate.
-You will notice that each selected texture becomes gray. Now press F12 to dump it.
+You will notice that each selected texture becomes gray/white. Now press F12 to dump it.
 
 <p align="center">
 <img width="804" height="495" alt="6" src="https://github.com/user-attachments/assets/f0dfea2c-72ec-428a-8b82-e8fefd0da543" />
