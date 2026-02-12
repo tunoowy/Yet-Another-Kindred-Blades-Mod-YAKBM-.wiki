@@ -16,7 +16,7 @@ This wiki page is not strictly related to YAKBM, but I decided to create it for 
 **Everything described below works for Prince of Persia: The Sands of Time, Prince of Persia: Warrior Within, and Prince of Persia: The Two Thrones**.
 The process described in this tutorial also works for every `.bf` file from the games mentioned above. Even if it’s a modified `.bf` file, the process is the same. So, for every game in the Sands Trilogy and every `.bf` file - after reading these instructions, you will be able to freely edit all textures in these games. But what is a `.bf` file? In short, it's a file format used by the PoP games to store textures and other assets. The scope of this tutorial covers textures only.
 
-If you have any questions or want to follow progress of our mod, visit our [Discord](https://discord.gg/38gyymtZCb).
+If you have any questions or want to follow the progress of our mod, visit our [Discord](https://discord.gg/38gyymtZCb).
 
 # 1. Setup
 
