@@ -110,7 +110,7 @@ Here's the result of our modification.
 <img width="784" height="610" alt="12" src="https://github.com/user-attachments/assets/73d8651e-efc4-40b4-81a2-66e4c9a6fc75" />
 </p>
 
-To make sure everything is correct, you can navigate through the texture thumbnails again and locate the textures we replaced. You'll notice that the texture on the left is the original, while the texture on the right shows our changes.
+To make sure everything is correct, you can navigate through the texture thumbnails again and locate the texture we replaced. You'll notice that the texture on the left is the original, while the texture on the right shows our changes.
 
 <p align="center">
 <img width="784" height="610" alt="13" src="https://github.com/user-attachments/assets/4389ada3-49b0-4dea-b44f-d73bd352b301" />
