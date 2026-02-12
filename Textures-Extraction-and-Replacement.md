@@ -89,7 +89,7 @@ Next, copy all the textures from the Dumps folder and paste them into the Replac
 You can also use peixoto’s built-in upscaler. Once you've completed the previous steps, just press the "Texture scalers" button and adjust the settings to your needs.
 
 <p align="center">
-<img width="901" height="380" alt="10" src="https://github.com/user-attachments/assets/1f849471-ad5b-4746-b5f0-573db0bc3845" />
+<img width="901" height="380" alt="10" src="https://github.com/user-attachments/assets/c2b07300-e63d-487f-98f3-f4c073ec1ada" />
 </p>
 
 # 5. Modification
