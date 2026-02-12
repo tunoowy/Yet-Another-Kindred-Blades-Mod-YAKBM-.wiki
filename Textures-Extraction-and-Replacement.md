@@ -20,7 +20,7 @@ If you have any questions or want to follow the progress of our mod, visit our [
 
 # 1. Setup
 
-Assuming you’ve already downloaded Peixoto Injector from this repository, all you need to do now is run `peixoto.bat`.
+Assuming you’ve already downloaded peixoto injector from this repository, all you need to do now is run `peixoto.bat`.
 If you get a popup warning about an unsecure file, ignore it. The program is safe, but your OS marks it as unsafe because it comes from an "unknown" source. Once you run the injector, find Prince of Persia in the list on the left. In this tutorial, we'll focus on Prince of Persia: The Two Thrones (T2T). After selecting T2T, scroll down the window on the right and make sure you have all of the following options checked, as shown below:
 * Texture swapping 
 * Force lockable textures 
